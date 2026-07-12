@@ -147,7 +147,7 @@
                              &msc SCRL_LEFT  &msc SCRL_DOWN    &msc SCRL_RIGHT                                                &msc SCRL_LEFT       &msc SCRL_DOWN       &msc SCRL_RIGHT
             >;
 
-            sensor-bindings = <&rsr_scrl &rsr_scrl>;
+            sensor-bindings = <&encoder_msc SCRL_DOWN SCRL_UP>, <&rsr_scrl>;
         };
 
         layer_1 {
@@ -171,7 +171,7 @@
                                &kp LEFT           &kp DOWN          &kp RIGHT                                   &kp LEFT               &kp DOWN           &kp RIGHT
             >;
 
-            sensor-bindings = <&encoder_kp LS(RIGHT_ARROW) LS(LEFT_ARROW)>;
+            sensor-bindings = <&encoder_kp LS(LEFT_ARROW) LS(RIGHT_ARROW)>;
         };
 
         layer_3 {
